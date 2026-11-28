@@ -2,7 +2,7 @@
 <div id="about-me" class="section level1">
 <h1>About Me</h1>
 
-<p><strong>I currently have support from OpenAI, Google, and Anthropic, so I try to give back to the community by using frontier models (e.g., Gpt 6.2 Sol, Opus 5.5, or Gemini 4 Carbon with settings for high reasoning, with https://github.com/M-Colley/agent-standards. The goal is to address long-standing real issues (as described in GitHub issues of the repos I use). All PRs are locally tested on real PCs.</strong></p>
+<p><strong>I currently have support from OpenAI, Google, and Anthropic, so I try to give back to the community by using frontier models (e.g., Gpt 6.2 Sol, Opus 5.5, or Gemini 4 Carbon with settings for high reasoning, with my (Agent Standards)[https://github.com/M-Colley/agent-standards). The goal is to address long-standing real issues (as described in GitHub issues of the repos I use). All PRs are locally tested on real PCs.</strong></p>
 
 <p>I am a tenured Associate Professor in HCI at the <strong>UCL Interaction Centre</strong>.
   
